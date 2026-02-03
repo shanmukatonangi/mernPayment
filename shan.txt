@@ -1,0 +1,2 @@
+APIKEY=rzp_test_SBiQ3EO0wQ4dH5
+Secret=C65sEhnqocLllOIHxwzP8ohO
